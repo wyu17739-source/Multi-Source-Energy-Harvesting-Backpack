@@ -35,6 +35,8 @@ The diagnostic stream reports a rounded mean. A saturated conversion yields `SAT
 
 ## Rebuild offline
 
+On Windows, extract or clone the repository into a short path such as `D:\Capstone`. Deeply nested directories can exceed the toolchain's object path limit. If CMake warns about this limit, start from a fresh extraction at a shorter path before configuring the build.
+
 Use the complete STM32CubeF1 **v1.8.7** package from STMicroelectronics. Set `STM32CUBE_F1_ROOT` to the extracted directory containing `Drivers/`. The [CubeMX configuration](capstone_stm32_sim.ioc) records CubeMX 6.17.0. Regeneration is unnecessary for this build.
 
 The verified Windows toolchain used Arm GNU Toolchain 14.2.Rel1 (GCC 14.2.1), CMake 4.4.4 and Ninja 1.13.2. Make those tools available on the command search path. Run the following in this directory in PowerShell, adjusting the package location if needed.
