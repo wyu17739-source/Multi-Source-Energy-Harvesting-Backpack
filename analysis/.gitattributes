@@ -1,0 +1,3 @@
+# Preserve the instrument CSV byte streams for SHA-256 verification.
+r01.csv -text
+r02.csv -text

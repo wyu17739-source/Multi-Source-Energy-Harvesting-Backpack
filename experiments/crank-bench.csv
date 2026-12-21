@@ -1,0 +1,45 @@
+experiment_id,run_id,date_local,hardware_revision,firmware_revision,condition,node_reference,quantity,raw_value,unit,instrument_setting,evidence_id,verification_status,notes
+EXP-08,C01-A,Unknown,Gerber 2026-11-12 / 实装修订号未确认,N/A,正常手摇，未见外接负载；负载状态待确认,发电机红-黑,Voltage approx,12,V,DMM DC; range unknown,PCB06-IMG-005,User observation,未记录圈数/转速、方向名称、照片读数
+EXP-08,C01-B,Unknown,Gerber 2026-11-12 / 实装修订号未确认,N/A,较快手摇,发电机红-黑,Voltage observed range,13–14,V,DMM DC,PCB06-IMG-005,User observation,未观察超过15 V不等于峰值上限
+EXP-08,C01-POL,Unknown,Gerber 2026-11-12 / 实装修订号未确认,N/A,正常手摇方向,发电机红-黑,Polarity,positive,,DMM,PCB06-IMG-005,User confirmed,焊前确认；逆向未记录
+EXP-06,P01-G1,2026-12-02 至 04（具体待确认）,Gerber 2026-11-12 / 实装修订号未确认,N/A,断电, J1 GND–J2 GND,Resistance/continuity,continuity,,DMM Ω / continuity,聊天口述,User confirmed,用户口述
+EXP-06,P01-G2,2026-12-02 至 04（具体待确认）,Gerber 2026-11-12 / 实装修订号未确认,N/A,断电, J1 GND–J3 GND,Resistance/continuity,continuity,,DMM Ω / continuity,聊天口述,User confirmed,用户口述
+EXP-06,P01-R1,2026-12-02 至 04（具体待确认）,Gerber 2026-11-12 / 实装修订号未确认,N/A,断电, J1 GEN+–GND,Resistance/continuity,overrange,20 MΩ range,DMM Ω / continuity,聊天口述,User confirmed,稳定后超量程；不代表无穷大
+EXP-06,P01-R2,2026-12-02 至 04（具体待确认）,Gerber 2026-11-12 / 实装修订号未确认,N/A,断电, J3 SENSE+–GND,Resistance/continuity,overrange,20 MΩ range,DMM Ω / continuity,聊天口述,User confirmed,R18实装需核对
+EXP-06,P01-C,2026-12-02 至 04（具体待确认）,Gerber 2026-11-12 / 实装修订号未确认,N/A,断电, J3 SENSE+–C1+,Resistance/continuity,continuity,,DMM Ω / continuity,聊天口述,User confirmed,用户口述；C1负极接地未单独记录
+EXP-06,P01-R0,Unknown,Gerber 2026-11-12 / 实装修订号未确认,N/A,断电,J1,Displayed reading,01.4,display,200 MΩ,PCB06-IMG-010,Photo / excluded,高量程，未转换为确定电阻
+EXP-06,P01-R3,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,断电，SW1 ON（按操作要求）,J2 OUT+–GND,Resistance,4.98,kΩ,20 kΩ,PCB06-IMG-011,Measured / photo,等效电阻，不是工作负载
+EXP-06,C04-01,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,8 V，渐进升压；SW1初始OFF,CH2,Vin,8.0,V,"E36312A CV, 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-013,Measured / photo,
+EXP-06,C04-01,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,8 V，渐进升压；SW1初始OFF,CH2,Iin,0.278,mA,"E36312A CV, 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-013,Measured / photo,
+EXP-06,C02-A,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,8 V输入，近空载,J3 SENSE+–GND,Voltage,7.78,V,DMM DC 20 V,PCB06-IMG-014,Measured / photo,与8 V照片关联，非同步采样
+EXP-06,C04-02A,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,初始调节，预期8 V,J2,Voltage,1.631,V,DMM DC 2 V,PCB06-IMG-015,Measured / photo,本次输入无同框证明
+EXP-06,C04-02B,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,快速调节后波动,J2,Voltage snapshot,0.003,V,DMM DC 2 V,PCB06-IMG-016,Measured / photo,曾达4–5 V为口述；根因未确认
+EXP-06,C04-03-06,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称6 V；空载；SW1 ON,CH2,Vin,6.001,V,"E36312A; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-019,Measured / photo,
+EXP-06,C04-03-06,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称6 V；空载；SW1 ON,CH2,Iin,2.074,mA,"E36312A; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-019,Measured / photo,
+EXP-06,C04-03-06,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称6 V；空载；SW1 ON,J2,Vout,5.02,V,"DT9205A DC 20 V; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-019,Measured / photo,
+EXP-06,C04-03-07,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称7 V；空载；SW1 ON,CH2,Vin,7.002,V,"E36312A; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-020,Measured / photo,
+EXP-06,C04-03-07,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称7 V；空载；SW1 ON,CH2,Iin,1.816,mA,"E36312A; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-020,Measured / photo,
+EXP-06,C04-03-07,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称7 V；空载；SW1 ON,J2,Vout,5.02,V,"DT9205A DC 20 V; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-020,Measured / photo,
+EXP-06,C04-02C,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称8 V；空载；SW1 ON,CH2,Vin,8.0,V,"E36312A; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-017; PCB06-IMG-018,Measured / photo,8 V 调压复测同时作为扫描参考点，不重复计数
+EXP-06,C04-02C,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称8 V；空载；SW1 ON,CH2,Iin,1.642,mA,"E36312A; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-017; PCB06-IMG-018,Measured / photo,8 V 调压复测同时作为扫描参考点，不重复计数
+EXP-06,C04-02C,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称8 V；空载；SW1 ON,J2,Vout,5.0,V,"DT9205A DC 20 V; CV, limit 100 mA, OVP 9.5 V, OCP 50 ms",PCB06-IMG-017; PCB06-IMG-018,Measured / photo,8 V 调压复测同时作为扫描参考点，不重复计数
+EXP-06,C04-03-10,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称10 V；空载；SW1 ON,CH2,Vin,10.001,V,"E36312A; CV, limit 100 mA, OVP 13.5 V, OCP 50 ms",PCB06-IMG-021,Measured / photo,
+EXP-06,C04-03-10,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称10 V；空载；SW1 ON,CH2,Iin,1.452,mA,"E36312A; CV, limit 100 mA, OVP 13.5 V, OCP 50 ms",PCB06-IMG-021,Measured / photo,
+EXP-06,C04-03-10,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称10 V；空载；SW1 ON,J2,Vout,5.03,V,"DT9205A DC 20 V; CV, limit 100 mA, OVP 13.5 V, OCP 50 ms",PCB06-IMG-021,Measured / photo,10 V 输出末位较浅，按照片和原记录5.03 V，建议核验原图
+EXP-06,C04-03-12,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称12 V；空载；SW1 ON,CH2,Vin,12.0,V,"E36312A; CV, limit 100 mA, OVP 13.5 V, OCP 50 ms",PCB06-IMG-022,Measured / photo,
+EXP-06,C04-03-12,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称12 V；空载；SW1 ON,CH2,Iin,1.334,mA,"E36312A; CV, limit 100 mA, OVP 13.5 V, OCP 50 ms",PCB06-IMG-022,Measured / photo,
+EXP-06,C04-03-12,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称12 V；空载；SW1 ON,J2,Vout,5.04,V,"DT9205A DC 20 V; CV, limit 100 mA, OVP 13.5 V, OCP 50 ms",PCB06-IMG-022,Measured / photo,
+EXP-06,C04-03-14,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称14 V；空载；SW1 ON,CH2,Vin,13.999,V,"E36312A; CV, limit 100 mA, OVP 15.5 V, OCP 50 ms",PCB06-IMG-023,Measured / photo,
+EXP-06,C04-03-14,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称14 V；空载；SW1 ON,CH2,Iin,1.257,mA,"E36312A; CV, limit 100 mA, OVP 15.5 V, OCP 50 ms",PCB06-IMG-023,Measured / photo,
+EXP-06,C04-03-14,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,标称14 V；空载；SW1 ON,J2,Vout,5.04,V,"DT9205A DC 20 V; CV, limit 100 mA, OVP 15.5 V, OCP 50 ms",PCB06-IMG-023,Measured / photo,
+EXP-06,C04-04-R,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,独立电阻、断电,Rload,Resistance,422,Ω,DMM 2 kΩ,PCB06-IMG-024,Measured / photo,
+EXP-06,C04-04,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 ON,CH2,Vin,12.001,V,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-025; PCB06-IMG-026; PCB06-IMG-027,Measured / photo,
+EXP-06,C04-04,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 ON,CH2,Iin,5.838,mA,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-025; PCB06-IMG-026; PCB06-IMG-027,Measured / photo,
+EXP-06,C04-04,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 ON,J2,Vout,4.94,V,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-025; PCB06-IMG-026; PCB06-IMG-027,Measured / photo,
+EXP-06,C04-05-OFF,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 OFF,CH2,Vin,12,V,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-028,Measured / photo,
+EXP-06,C04-05-OFF,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 OFF,CH2,Iin,1.275,mA,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-028,Measured / photo,
+EXP-06,C04-05-OFF,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 OFF,J2,Vout,0,V,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-028,User observation,OFF 0 V 为用户口述，未提供DMM照片
+EXP-06,C04-05-ON,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 ON,CH2,Vin,12,V,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-029,Measured / photo,
+EXP-06,C04-05-ON,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 ON,CH2,Iin,5.796,mA,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-029,Measured / photo,
+EXP-06,C04-05-ON,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,422 Ω; SW1 ON,J2,Vout,4.93,V,E36312A CV / DMM DC 20 V; 100 mA; OVP 13.5 V; OCP 50 ms,PCB06-IMG-029,Measured / photo,
+EXP-06,C02-B,2026-12-04,Gerber 2026-11-12 / 实装修订号未确认,N/A,断电二极管挡,J1 GEN+–J3 SENSE+,Forward drop approx,0.18,V,DT9205A diode,聊天口述,User observation,反向读数未明确提供；不宣称反向OL已记录

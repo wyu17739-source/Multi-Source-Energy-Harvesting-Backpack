@@ -1,0 +1,21 @@
+﻿test,node,value,unit,source
+02.1/1B,J1+ → IN+,导通,,user
+02.1/1B,J1− → IN−,导通,,user
+02.1/1B,BT1+ → B+,导通,,user
+02.1/1B,BT1− → B−,导通,,user
+02.1/1B,J2+ → OUT+,导通,,user
+02.1/1B,J2− → OUT−,导通,,user
+02.1/1B,J1+ → J1−,不蜂鸣,,user
+02.1/1B,BT1+ → BT1−,不蜂鸣,,user
+02.1/1B,J2+ → J2−,不蜂鸣,,user
+02.2,cell,4.13,V,user
+02.2,holder,4.13,V,user
+02.2,J2,4.13,V,user
+02.3,Vin,5,V,user form
+02.3,Iin,2.65,mA,user form
+02.3,Vin,5.008,V,F02
+02.3,Iin,2.258,mA,F02
+02.3,Vbat,4.13,V,user form
+02.3,current setting initial,0.2,A,user OC
+02.3,current setting revised,0.5,A,F02
+02.5,LED blink,normal,,user

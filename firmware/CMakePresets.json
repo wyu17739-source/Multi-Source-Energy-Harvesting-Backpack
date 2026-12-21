@@ -1,0 +1,93 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "default",
+            "hidden": true,
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/${presetName}",
+		    "toolchainFile": "${sourceDir}/cmake/gcc-arm-none-eabi.cmake",
+            "cacheVariables": {
+            }
+        },
+        {
+            "name": "Debug",
+            "inherits": "default",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug"
+            }
+        },
+        {
+            "name": "Release",
+            "inherits": "default",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release"
+            }
+        },
+        {
+            "name": "DfuApp",
+            "inherits": "Release",
+            "cacheVariables": {
+                "CAPSTONE_DFU_APP": "ON"
+            }
+        },
+        {
+            "name": "OledF01",
+            "inherits": "DfuApp",
+            "cacheVariables": {
+                "CAPSTONE_OLED_F01": "ON"
+            }
+        },
+        {
+            "name": "LedControl",
+            "inherits": "OledF01",
+            "cacheVariables": {
+                "CAPSTONE_LED_CONTROL": "ON"
+            }
+        },
+        {
+            "name": "AdcMonitor",
+            "inherits": "LedControl",
+            "cacheVariables": {
+                "CAPSTONE_ADC_MONITOR": "ON"
+            }
+        },
+        {
+            "name": "RenodeSmoke",
+            "inherits": "Debug",
+            "cacheVariables": {
+                "CAPSTONE_RENODE_SMOKE": "ON"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "Debug",
+            "configurePreset": "Debug"
+        },
+        {
+            "name": "Release",
+            "configurePreset": "Release"
+        },
+        {
+            "name": "DfuApp",
+            "configurePreset": "DfuApp"
+        },
+        {
+            "name": "OledF01",
+            "configurePreset": "OledF01"
+        },
+        {
+            "name": "LedControl",
+            "configurePreset": "LedControl"
+        },
+        {
+            "name": "AdcMonitor",
+            "configurePreset": "AdcMonitor"
+        },
+        {
+            "name": "RenodeSmoke",
+            "configurePreset": "RenodeSmoke"
+        }
+    ]
+}

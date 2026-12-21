@@ -1,0 +1,9 @@
+﻿test_id,date,hw_rev,node,condition,quantity,value,unit,evidence,status
+BAT01,2026-12-07,1.0,holder,open circuit,voltage,4.1,V,F15,photo
+BAT02,2026-12-07,1.0,J2,no external load,voltage,4.97,V,F19,photo
+BAT02,2026-12-07,1.0,H8,no external load,voltage,4.98,V,F20,photo
+BAT02,2026-12-07,1.0,H8,no external load,observed range,4.97–4.98,V,user,reported
+BAT03,2026-12-07,1.0,H8-side load,resistive load,voltage,4.96,V,F21,photo
+BAT03,2026-12-07,1.0,resistor,measurement condition unspecified,resistance,488,ohm,user,approximate measured
+BAT03,2026-12-07,1.0,J1,loaded,voltage,,V,,not measured
+BAT03,2026-12-07,1.0,battery,loaded,current,,mA,,not measured

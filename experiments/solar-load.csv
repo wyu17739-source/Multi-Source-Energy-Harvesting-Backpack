@@ -1,0 +1,8 @@
+﻿Test_ID,Condition,R_ohm,V_load_V,I_calc_mA,P_calc_mW,Notes
+B02-T01,Indoor weak light,501,0.238,0.4750499001996008,0.11306187624750498,Calculated from resistance and voltage; not direct current measurement
+B02-T03,Indoor repeat,501,0.221,0.4411177644710579,0.0974870259481038,Calculated from resistance and voltage; not direct current measurement
+B02-T04,Flashlight approx.,501,0.3,0.5988023952095808,0.17964071856287425,Calculated from resistance and voltage; not direct current measurement
+B02-T05,Outdoor,501,10.79,21.53692614770459,232.3834331337325,Calculated from resistance and voltage; not direct current measurement
+B03-T06,DC supply load,501,5.08,10.139720558882235,51.509780439121755,Calculated from resistance and voltage; not direct current measurement
+B04-T02a,PV load snapshot,501,5.14,10.25948103792415,52.733732534930134,Calculated from resistance and voltage; not direct current measurement
+B04-T02b,PV load snapshot,501,5.15,10.279441117764472,52.93912175648703,Calculated from resistance and voltage; not direct current measurement

@@ -1,0 +1,13 @@
+designator,channel,pcb_layer,component_type,phase02_recommended,tolerance,approval_date
+R_BAT1,Battery,Top,Resistor,10 kOhm,±1%,2026-12-15
+R_BAT2,Battery,Top,Resistor,10 kOhm,±1%,2026-12-15
+C_BAT,Battery,Top,MLCC Capacitor,100 nF,X7R/X5R (>=16V),2026-12-15
+R_SYS1,Boost,Bottom,Resistor,12 kOhm,±1%,2026-12-15
+R_SYS2,Boost,Bottom,Resistor,10 kOhm,±1%,2026-12-15
+C_SYS,Boost,Bottom,MLCC Capacitor,220 nF,X7R/X5R (>=16V),2026-12-15
+R_SOLAR1,Solar,Top,Resistor,56 kOhm,±1%,2026-12-15
+R_SOLAR2,Solar,Top,Resistor,10 kOhm,±1%,2026-12-15
+C_SOLAR,Solar,Top,MLCC Capacitor,470 nF,X7R/X5R (>=16V),2026-12-15
+R_CRANK1,Crank,Top,Resistor,100 kOhm,±1%,2026-12-15
+R_CRANK2,Crank,Top,Resistor,10 kOhm,±1%,2026-12-15
+C_CRANK,Crank,Top,MLCC Capacitor,100 nF,X7R/X5R (>=16V),2026-12-15

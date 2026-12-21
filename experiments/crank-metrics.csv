@@ -1,0 +1,45 @@
+group,metric,value,notes
+S01_NoLoad,Vpp_B20_5us_mean_mV (n=3),326.67,range 284.0-380.0 mV
+S01_NoLoad,Vrms_B20_5us_mean_mV (n=3),32.77,range 17.6-48.7 mV
+S01_NoLoad,Burst_Freq_FFT_Hz (100us/div),3333.3,T_burst ~ 300.0 us
+S01_NoLoad,Relative_Ripple_B20_5us_pct,6.46,Vpp_mean / 5.058 V DC
+S02_Load488,Vpp_B20_5us_mean_mV (n=3 settled),448.0,range 416.0-496.0 mV (R02-R04)
+S02_Load488,Vrms_B20_5us_mean_mV (n=3 settled),40.02,range 34.8-43.8 mV (R02-R04)
+S02_Load488,Burst_Freq_FFT_Hz (100us/div),23333.3,T_burst ~ 42.9 us
+S02_Load488,Relative_Ripple_B20_5us_pct,8.96,Vpp_mean / 5.002 V DC
+S02_Load488,DC_Pin_mW,65.61,12.008 V * 5.464 mA
+S02_Load488,DC_Pout_DMM_mW,50.82,4.98^2 / 488 ohm; Iout=10.20 mA
+S02_Load488,DC_Efficiency_est_pct,77.46,DC sequential estimate
+S03_Slow_6turns,Vmax_V / ActiveMean_V (t>=1.5s),6.5,"Vmin=-0.10V, full_mean=3.75V, active_mean=4.50V, active_rms=4.60V"
+S03_Normal_10turns,Vmax_V / ActiveMean_V (t>=1.5s),9.9,"Vmin=-0.10V, full_mean=6.46V, active_mean=7.91V, active_rms=7.96V"
+S03_Fast_18turns,Vmax_V / ActiveMean_V (t>=1.5s),17.5,"Vmin=-0.10V, full_mean=10.60V, active_mean=13.73V, active_rms=13.82V"
+S03_Commutation_1ms,Commutation_Ripple_Freq_Hz,916.7,"Vmean=8.59V, Vpp=1.60V (5 MSa/s FULL)"
+S06_R01_488ohm_15turns_active(t>=0),Pout_Dynamic_RMS_mW (mean(v^2)/R),40.76,Vmean^2/R would give 40.42 mW; Iout_avg=9.10 mA
+S06_R01_488ohm_15turns_active(t>=0),J2_Vmean_V / Vrms_V / Vmin_V / Vmax_V,4.442,"Vrms=4.460V, Vmin=2.52V, Vmax=5.16V; J3_mean=4.68V, J3_max=5.56V"
+S06_R01_488ohm_15turns_active(t>=0),"Sustained_Regulated_Pct (>=4.50V, 50ms MA) / Dropouts",59.0,14 sustained dropout events below 4.50 V
+S06_R02_488ohm_22to25turns_steady(t>=0.5s),Pout_Dynamic_RMS_mW (mean(v^2)/R),47.86,Vmean^2/R would give 47.85 mW; Iout_avg=9.90 mA
+S06_R02_488ohm_22to25turns_steady(t>=0.5s),J2_Vmean_V / Vrms_V / Vmin_V / Vmax_V,4.832,"Vrms=4.833V, Vmin=4.52V, Vmax=5.24V; J3_mean=10.43V, J3_max=11.48V"
+S06_R02_488ohm_22to25turns_steady(t>=0.5s),"Sustained_Regulated_Pct (>=4.50V, 50ms MA) / Dropouts",99.5,1 sustained dropout events below 4.50 V
+S07_NoLoad,t_reg_start_s,0.0306,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,t_stop_est_s,3.6614,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,v_j3_at_stop_V,7.32,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,t_drop_4V50_s,4.7394,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,v_j3_at_drop_V,4.6,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,t_holdup_s,1.078,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,t_uvlo_0V5_s,5.1842,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,t_dropout_to_uvlo_s,0.4448,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,v_j3_uvlo_V,3.08,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,t_recovery_0V5_to_4V50_s,0.0441,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_NoLoad,delta_E_C1_holdup_mJ_nominal,16.21,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,t_reg_start_s,0.0286,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,t_stop_est_s,2.8018,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,v_j3_at_stop_V,11.16,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,t_drop_4V50_s,3.7175,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,v_j3_at_drop_V,4.68,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,t_holdup_s,0.9157,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,t_uvlo_0V5_s,3.8818,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,t_dropout_to_uvlo_s,0.1643,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,v_j3_uvlo_V,3.08,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,t_recovery_0V5_to_4V50_s,0.0361,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,delta_E_C1_holdup_mJ_nominal,51.32,"Threshold: reg>=4.75V, UVLO<0.5V"
+S07_Load488ohm,p_out_active_mW,47.9,"Threshold: reg>=4.75V, UVLO<0.5V"

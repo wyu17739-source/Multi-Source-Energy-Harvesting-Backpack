@@ -1,0 +1,31 @@
+﻿Test_ID,Date_time,Condition,Load,Measurement_node,Quantity,Raw_value,Unit,Instrument,Mode,Evidence_ID,Evidence_type,Notes
+B01-T01,Unknown; sequence per conversation,Outdoor natural light,Open circuit,PV terminals,Voltage,11.58,V,DT9205A,DC V,SOL-IMG-006,Measured,Inner red / outer black; positive reading
+B01-T02,Unknown; sequence per conversation,Paper-covered outdoors,Open circuit,PV terminals,Voltage,8.59,V,DT9205A,DC V,SOL-IMG-007,Measured,Photo reads 8.59; prior assistant recorded 8.58; original photo takes precedence pending user verification
+B01-T03,Unknown; sequence per conversation,Indoor light; DC adapter,Open circuit,PV terminals,Voltage,5.65,V,DT9205A,DC V,SOL-IMG-009,Measured,"Red positive, purple negative"
+B02-T02,Unknown; sequence per conversation,Indoor; load removed,Open circuit,PV terminals,Voltage,6.06,V,DT9205A,DC V,SOL-IMG-013,Measured,"Sequential measurement, not simultaneous"
+B02-T06,Unknown; sequence per conversation,Outdoor; load removed,Open circuit,PV terminals,Voltage,12.1,V,DT9205A,DC V,SOL-IMG-016,Measured,Sequential measurement; angle/light not controlled
+B02-R,Unknown; sequence per conversation,Disconnected resistor,Isolated,Resistor leads,Resistance,501,ohm,DT9205A,2 kΩ,SOL-IMG-011,Measured,Display .501 kΩ; nominal about 500 Ω; power rating unknown
+B02-T01,Unknown; sequence per conversation,Indoor weak light,501 Ω,Load terminals,Voltage,0.238,V,DT9205A,DC V,SOL-IMG-012,Measured,Connection based on user report and photos; light not measured
+B02-T03,Unknown; sequence per conversation,Indoor weak light repeat,501 Ω,Load terminals,Voltage,0.221,V,DT9205A,DC V,SOL-IMG-014,Measured,Connection based on user report and photos; light not measured
+B02-T05,Unknown; sequence per conversation,Outdoor natural light,501 Ω,Load terminals,Voltage,10.79,V,DT9205A,DC V,SOL-IMG-015,Measured,Connection based on user report and photos; light not measured
+B02-T04,Unknown; sequence per conversation,Phone flashlight,501 Ω,Load terminals,Voltage,0.3,V,DT9205A,DC V,User statement,Approximate observation,~0.2 to ~0.3 V; distance unknown
+B03-T00,Unknown; sequence per conversation,Initial supply setup,No board energized,CH2,Voltage set,12,V,Keysight E36312A CH2,Setpoint,SOL-IMG-020,Setting,
+B03-T00,Unknown; sequence per conversation,Initial supply setup,No board energized,CH2,OVP set,5.5,V,Keysight E36312A CH2,Setpoint,SOL-IMG-020,Setting,Corrected to 13 V before tests
+B03-F01,Unknown; sequence per conversation,"Direct 12 V startup, SW1 on",No external load,CH2,Voltage after trip,0.004,V,Keysight E36312A CH2,OC,SOL-IMG-021,Measured,
+B03-F01,Unknown; sequence per conversation,"Direct 12 V startup, SW1 on",No external load,CH2,Current after trip,0.0,mA,Keysight E36312A CH2,OC,SOL-IMG-021,Measured,"Post-trip, not peak current"
+B03-T03,Unknown; sequence per conversation,Slow ramp to 12 V; initial output,No external load,CH2 / J1 source,Voltage,12.001,V,Keysight E36312A CH2,CV,SOL-IMG-023,Measured,
+B03-T03,Unknown; sequence per conversation,Slow ramp to 12 V; initial output,No external load,CH2 / J1 source,Current,0.029,A,Keysight E36312A CH2,CV,SOL-IMG-023,Measured,
+B03-T05,Unknown; sequence per conversation,Adjusted output; unloaded,No external load,CH2 / J1 source,Voltage,12.003,V,Keysight E36312A CH2,CV,SOL-IMG-026,Measured,
+B03-T05,Unknown; sequence per conversation,Adjusted output; unloaded,No external load,CH2 / J1 source,Current,0.022,A,Keysight E36312A CH2,CV,SOL-IMG-026,Measured,
+B03-T06,Unknown; sequence per conversation,Adjusted output; loaded,501 Ω,CH2 / J1 source,Voltage,11.999,V,Keysight E36312A CH2,CV,SOL-IMG-028,Measured,
+B03-T06,Unknown; sequence per conversation,Adjusted output; loaded,501 Ω,CH2 / J1 source,Current,0.027,A,Keysight E36312A CH2,CV,SOL-IMG-028,Measured,
+B03-T03,Unknown; sequence per conversation,Initial output,No external load,Module OUT,Voltage,11.0,V,ZX-052 V2.0 onboard display,OUT,SOL-IMG-024,Approximate display,
+B03-T04,Unknown; sequence per conversation,Initial output; before adjustment,No external load,J2,Voltage,11.1,V,DT9205A,DC V,User statement,User-reported measurement,
+B03-T05,Unknown; sequence per conversation,Adjusted output,No external load,J2,Voltage,5.09,V,DT9205A,20 V DC,SOL-IMG-025,Measured,
+B03-T06,Unknown; sequence per conversation,Adjusted output,501 Ω,J2 / load,Voltage,5.08,V,DT9205A,20 V DC,SOL-IMG-028,Measured,
+B04-T01,Unknown; sequence per conversation,Outdoor; real PV,No external load,Module OUT,Voltage,5.1,V,ZX-052 V2.0 onboard display,OUT,SOL-IMG-030,Approximate display,User reports stable; no DMM photo for unloaded output
+B04-T02,2026-12-07 (message context),Outdoor sun,501 Ω,J2 / load,Voltage,5.14,V,DT9205A,20 V DC,SOL-IMG-031,Measured,Two snapshots of same run; not independent repetitions
+B04-T02,2026-12-07 (message context),Outdoor sun,501 Ω,J2 / load,Voltage,5.15,V,DT9205A,20 V DC,SOL-IMG-033,Measured,Two snapshots of same run; not independent repetitions
+B04-T02,2026-12-07 (message context),Outdoor sun,501 Ω,Module OUT,Voltage,5.1,V,ZX-052 V2.0 onboard display,OUT,SOL-IMG-032,Approximate display,
+B04-T02,2026-12-07 (message context),Outdoor sun,501 Ω,J2 / load,Observed range,5.15–5.16,V,User observation,DC V,User statement,Approximate observation,
+B04-T03,Unknown; sequence per conversation,Natural cloud shading,501 Ω,J2 / load,Observed range,3–4,V,User observation,DC V,User statement,Qualitative observation,"Revised by user from ~3 V; no photo, input voltage, irradiance or waveform"

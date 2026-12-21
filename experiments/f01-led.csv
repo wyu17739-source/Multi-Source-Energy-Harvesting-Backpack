@@ -1,0 +1,4 @@
+run_id,command_ascii,uart_response,operator_observation,functional_check,uart_log_sha256
+EXP04-F01-20261216T165801+0800-r01,1,LED ON,Blue PC13 changed from blinking to steady on,PASS,280df0a21c6d123c4c9eb029353dbc9159b45841110c393964879c6f7d735a32
+EXP04-F01-20261216T165923+0800-r01,0,LED OFF,"Blue PC13 off, red power LED remained on",PASS,2bc6ad8fe910b2023dfa24e144b9c079c8399483d3ee1c39166b7b4adb4e9ba8
+EXP04-F01-20261216T170155+0800-r01,B,LED BLINK,Blue PC13 resumed blinking approximately twice per second (visual estimate),PASS,72040e513e31b7e3dfd0eaa9caf7101e71404aad53e557984c373a4abdbb77b5

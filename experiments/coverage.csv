@@ -1,0 +1,46 @@
+﻿Legacy ID,Original planned scope,V2.1 section,Appendix E references (including planned rows),Evidence status,Scope or gap
+ENV-00 (ENV1-ENV7),Lab Automation & Instrument Verification (RTC1002 + E36312A),3.12,E001–E007,已有记录,环境及单点验证，不作全量程校准证明
+A01,Type-C 1 Fallback 5 V Input Baseline (PCB-01),4.8.2,E009–E011,局部,备用输入基线，整链见 G01
+E01,Single-Source Passive OR-ing Verification (PCB-01),4.7.2,E008–E009,已有记录,各输入单路选通
+E02,SS34 Schottky Diode Forward Drop & Loss Characterization,4.7.3,"E008,E012",局部,二极管档与空载记录，缺同工况带载损耗
+E03,Multi-Source Passive Selection & Priority (PCB-01),4.7.4,E012,局部,两组稳态，未验证动态切换
+E04,Reverse-Feed Isolation Verification (PCB-01),4.7.5,E011–E012,间接,反偏推断，不代表已测反向电流
+A02,TP4056 Charging Characteristics (PCB-02),4.8.3,E013–E015,局部,输入端与 LED，缺电芯支路电流和完整 CC/CV
+A03,18650 Battery & Protected Output Verification (PCB-02),4.8.4,"E014,E016,E021",局部,受保护输出和轻载，实际容量与保护阈值未核
+A04,MT3608 Boost Calibration & No-Load Line Regulation (PCB-03),4.9.2,E017–E019,已有记录,调压及空载扫描
+A05,"USB Output Load Regulation & Output Ripple (EXP-03.4, BAT03, EXP-03.6)","4.9.3, 4.9.5",E020–E022,局部,轻载、纹波与本底，较高负载待 G04
+A06,MT3608 Board-Level Conversion Efficiency,4.9.4,E020,推算,电阻取值敏感，不能外推到额定工况
+F01,"STM32 Blue Pill Firmware, USB DFU & OLED I2C Verification",4.10.3,E026–E028,已有记录,固定显示、指令与主机计时，不证明 ADC 精度
+F02,STM32 4-Channel ADC Front-End Design & Calibration,4.10.4,"E023–E025,E029–E031",局部,前端、试写及开路快照，缺四路校准
+F03,Multi-Channel Source & Battery OLED Monitoring (PCB-04),4.10.5,E031,待验证,四路带信号联动和独立参考值
+F04,INA219 Current/Power Sensing Verification,4.10.6,NA,未确认实装,现版图面无 INA219，未列作板载测量
+EXP-04-SPDT,PCB-04 Dual-Source SPDT & Type-C 2 Power Switching,4.10.7,NA,待验证,EXT 有电、无外电及 BOOST，检查供电与回供
+B01,Solar Panel Open-Circuit Voltage & Polarity Verification,4.4.2,"E046,E049",已有记录,区分不同光照与批次
+B02,Solar Panel Single-Load Output Characterization,4.4.3,E047–E049,已有记录,单负载与开路，非完整 I–V 曲线
+B03,"PCB-05 LM2596 Buck Controlled-DC, Ripple & Slow-Ramp Startup",4.4.4,E032–E035,已有记录,受控输入、调压、纹波和缓升启动
+B04,Real Solar-to-PCB-05 Power Conditioning Verification,4.4.5,E036–E037,已有记录,光伏接调理板，未论证电池侧功率
+B05,Solar-to-OR-ing Interface Verification (Merged into G02),4.4.6,"E036,E069",并入 G02,仅调理端有数据，母线接口待验证
+R01,30-Minute Timed Solar Energy Output (0/5/10/15/20/25/30 min),4.4.7,E051,待核,未找到完整 30 min 序列
+R02,Three-Day Same-Hour Solar Repeatability Study,4.4.8,E052,待核,未找到同一时段三日序列
+R04,"Solar Shading, Tilt Angle & Temperature Sensitivity",4.4.10,E050,局部,遮挡有观察，倾角和温度未定量
+C01,Standalone Hand-Crank Generator Output Characterization,4.5.2,E053–E058,已有记录,发电机空载分档，转速未标定
+C02,PCB-06 Series SS34 Polarity-Protection Verification,4.5.3,E038,局部,正向路径，未量化反向漏电
+C03,PCB-06 1000 uF Buffer Filtering & Hold-Up Dynamics,4.5.4,"E042,E045",局部,停摇衰减，无同条件去电容对照
+C04,"PCB-06 MP1584 Controlled-DC Regulation, Efficiency & Ripple",4.5.5,E039–E041,已有记录,保留异常重调，分开记录空载与轻载
+C05,Integrated Real Hand-Crank-to-PCB-06 Conditioning,4.5.6,E042–E044,已有记录,488 Ω，窗口和 ±5% 判据分列
+D01,Single 27 mm PZT Ceramic Disc Raw Bipolar Output,4.6.2,E059–E063,已有记录,独立高阻电压，未测带载功率
+D02,Piezoelectric Rectification & Capacitor Energy Storage,4.6.3,E064,移出范围,无整流储能实测
+D03,PZT Element Size Comparison (27 mm vs 35 mm),4.6.4,E064,移出范围,无两种尺寸配对实测
+D04,Series Connection of Multiple PZT Discs (1 / 2 / 4 pcs),4.6.5,E065,仅模型,无多片实测
+D05,High-Impedance vs Rectified/Loaded Piezo Output,4.6.6,E066,仅文献,原计划带载比较移出，本样品功率 NA
+P01,"Modular PCB Physical, Bare-Board & Soldering Inspection",4.3.8.1,"E008,E013,E017,E025,E032,E038",局部,各板检查深度不同，照片见 PH-A01 至 A14，E032 仅反映首次上电
+P02,Standalone Module vs Carrier-PCB Performance Comparison,4.3.8.2,"E019–E022,E033,E039",局部,载板数据可查，缺同器件同工况配对
+P03,Inter-Board Interface Pinout & Protected Return Path Audit,4.3.8.3,E067,待验证,各板通断记录不能替代整机回流审计
+G01,Type-C 1 -> PCB-01 OR-ing -> PCB-02 TP4056 -> 18650 Charging,4.11.3,E068,待验证,备用输入至电芯
+G02,Solar -> PCB-05 -> PCB-01 -> PCB-02 Real Battery Charging (+ B05),4.11.4,E069,待验证,真实光伏至电芯，关联 B05
+G03,Hand-Crank -> PCB-06 -> PCB-01 -> PCB-02 Battery Charging,4.11.5,E070,待验证,手摇至电芯
+G04,Battery-Only (PCB-02 Protected) -> PCB-03 -> USB-A 5 V Load,4.11.6,"E021,E071",待验证,单板轻载可查，整机负载未核
+G05,Full Six-Board Multi-Mode Prototype Demonstration,4.11.8,E074,待验证,各模式分别核对，保留失败状态
+R03,Solar-to-Battery End-to-End Energy Accounting,4.4.9,E072,待验证,需同一时间基准的输入与储能侧记录
+M01,Safe Demo Battery Preparation & Baseline Logging,4.11.7,E073,待验证,演示前状态和日期
+M02,Final Demonstration Rehearsal & Script Verification,4.11.9,E075,待验证,实际演示记录、异常及复核人
